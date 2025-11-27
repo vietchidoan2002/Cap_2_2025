@@ -1,0 +1,4 @@
+
+
+
+ngữ pháp hoặc từ vựng phải load rồi import raw vô chứ liên keesrt objid thì sau khi xóa nó sẽ mất
